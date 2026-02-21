@@ -1,0 +1,13 @@
+# Essay Tasks
+
+## Task 1: Evaluate Emotional Immediacy
+
+Assess how quickly and forcefully each cat picture produces a gut-level emotional reaction in the viewer. The function must determine whether the image hits instantly — provoking a laugh, a gasp, a softening, or an involuntary smile — without requiring any context, explanation, or second look. Images that bypass deliberation and strike the viewer like a small, furry lightning bolt in the first half-second should score highest on this dimension. Images that are charming only upon reflection, or that require patience or interpretation to appreciate, should score lower. This task measures the ignition of the share impulse: if the image does not produce a fast, visceral, unmistakable emotional event, the engine of sharing never turns over.
+
+## Task 2: Evaluate Universal Resonance
+
+Assess how broadly each cat picture's emotional impact would transfer across different viewers — the degree to which a person seeing the image would feel confident that nearly anyone else would react just as strongly. The function must distinguish between images that provoke deep but private or niche reactions and images that tap into broadly shared human experiences of cats: the absurdity of their physics-defying poses, the contrast between feline dignity and ridiculousness, the tenderness provoked by postures of sleep or trust. Images that would land for strangers as reliably as for friends — images that feel less like a personal treasure and more like a public good — should score highest. Images whose appeal depends on specific context, insider knowledge, or personal association should score lower, even if they are individually moving.
+
+## Task 3: Evaluate the Surplus That Demands a Witness
+
+Assess the degree to which each cat picture creates an emotional experience that feels incomplete, almost uncomfortable, when experienced alone — the feeling that the image is too good to keep to oneself. The function must determine whether the image produces a self-contained, privately satisfying experience that a viewer can appreciate and move on from, or whether it generates an emotional surplus that has no release valve except another person's reaction. Images that create a low-grade compulsion to share — a sense that keeping them to oneself would be a small act of hoarding, that the image belongs to more people than just the person who found it — should score highest. This task measures the specific pressure that transforms a pleasant viewing into a social reflex: the difference between thinking "this is great" and thinking "someone else has to see this right now."

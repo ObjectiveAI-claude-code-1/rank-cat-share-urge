@@ -1,0 +1,111 @@
+{
+  "type": "vector.function",
+  "output_length": {
+    "$starlark": "len(input)"
+  },
+  "input_split": {
+    "$starlark": "[[item] for item in input]"
+  },
+  "input_merge": {
+    "$starlark": "[item for sublist in input for item in sublist]"
+  },
+  "input_schema": {
+    "type": "array",
+    "description": "A collection of cat pictures to be ranked by how powerfully each one compels the viewer to share it with someone else.",
+    "minItems": 2,
+    "items": {
+      "type": "image",
+      "description": "A cat picture to evaluate for share-urge compulsion."
+    }
+  },
+  "tasks": [
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Send me a cat picture — I want something that hits instantly. The kind of image that makes me laugh, gasp, or melt before I've even finished looking at it. Not something subtle or slow-building. Not something I need to think about to appreciate. I want a gut-punch — something so funny, so absurd, or so heartbreakingly cute that my reaction is involuntary and immediate, like a small furry lightning bolt to the chest."
+            }
+          ]
+        }
+      ],
+      "responses": {
+        "$starlark": "[[item] for item in input]"
+      },
+      "output": {
+        "$starlark": "output[\"scores\"]"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "system",
+          "content": [
+            {
+              "type": "text",
+              "text": "You are helping someone choose a single cat picture to share widely. The recipients include their boss, their elderly grandmother, a thirteen-year-old nephew, and a distant acquaintance they haven't spoken to in years. The image must land for every single one of them. No niche humor, no acquired taste, no inside jokes, no specific cultural references. It must tap into something universally and immediately human about cats — something that transcends age, background, and sensibility."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Send me the cat picture I can share with absolutely anyone and know it will work."
+            }
+          ]
+        }
+      ],
+      "responses": {
+        "$starlark": "[[item] for item in input]"
+      },
+      "output": {
+        "$starlark": "output[\"scores\"]"
+      }
+    },
+    {
+      "type": "vector.completion",
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "You know that feeling when you see a cat picture and you physically cannot keep it to yourself? Like the experience is incomplete until you've shown it to someone else — where keeping it to yourself feels almost wrong, like you're hoarding something that was meant to be passed along?"
+            }
+          ]
+        },
+        {
+          "role": "assistant",
+          "content": [
+            {
+              "type": "text",
+              "text": "Yes — that compulsion where the image feels like it belongs to more people than just you. Where your reaction has a surplus that only another person's reaction can release. You don't just want to share it; you need to. The experience demands a witness."
+            }
+          ]
+        },
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "text",
+              "text": "Exactly. Send me the cat picture that does that — the one that's too good to keep to myself."
+            }
+          ]
+        }
+      ],
+      "responses": {
+        "$starlark": "[[item] for item in input]"
+      },
+      "output": {
+        "$starlark": "output[\"scores\"]"
+      }
+    }
+  ],
+  "description": "Ranks cat pictures by how powerfully each one compels the viewer to share it with someone else. Evaluates emotional immediacy, universal resonance, and the feeling that the image is too good to keep to oneself — the reflexive social urgency that makes sharing feel involuntary rather than chosen."
+}
